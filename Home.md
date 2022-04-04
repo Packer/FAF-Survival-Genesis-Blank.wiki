@@ -15,9 +15,9 @@ Mission Scripting:
 * Map Length
 
 Waves:
-* Creating New one
+* Creating a Wable Table
 * Creating Boss Waves
-* How to Add Nukes
+* Adding Nukes
 * Custom Unit Spawning
 
 Unit Tables:
