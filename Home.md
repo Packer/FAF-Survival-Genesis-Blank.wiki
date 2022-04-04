@@ -1,5 +1,4 @@
 # Survival Genesis Script
-* **[About](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/About)**
 * **[FAQ](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/FAQ)**
 
 ## Project Setup
