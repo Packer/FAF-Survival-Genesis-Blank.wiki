@@ -1,5 +1,47 @@
-Basic Script Editing
-    Setup Scenario File
+# Editing the Scripts
+If you're new to script editing, you only need a simple text editor such as Notepad on windows, simply open the lua files with notepad and basic edits should be possible.
+For more information on Mission Scripting, check out this FAForever wiki page ([Link](https://wiki.faforever.com/en/Mission-Scripting))
+
+# Scenario File Setup
+The scenario file is almost exactly the same as a standard generated scenario file, except for one line. The directory line is a necessary line that saves a lot of overhead each map version but can be easily deleted by Map Editors, its important to keep a backup on hand or be aware that this line is easily deleted.
+It is recommended that you keep a copy of the map's scenario file open in a notepad while you work in a map editor and save the notepad after every map editor save.
+
+Example:
+`directory = '/maps/survival_genesis_blank.v0001/',`
+
+Example of Scenario file with the directory line:
+```
+version = 3 -- Lua Version. Dont touch this
+ScenarioInfo = {
+    name = "Survival Genesis Blank",
+    description = "Survival mode created by Packer.",
+    preview = '',
+    map_version = 1,
+    type = 'skirmish',
+    starts = true,
+    size = {512, 512},
+    reclaim = {0, 0},
+    map = '/maps/survival_genesis_blank.v0001/survival_genesis_blank.scmap',
+    save = '/maps/survival_genesis_blank.v0001/survival_genesis_blank_save.lua',
+    script = '/maps/survival_genesis_blank.v0001/survival_genesis_blank_script.lua',
+    directory = '/maps/survival_genesis_blank.v0001/',
+    norushradius = 40,
+    Configurations = {
+        ['standard'] = {
+            teams = {
+                {
+                    name = 'FFA',
+                    armies = {'ARMY_1', 'ARMY_2', 'ARMY_3', 'ARMY_4', 'ARMY_5', 'ARMY_6'}
+                },
+            },
+            customprops = {
+                ['ExtraArmies'] = STRING( 'ARMY_17 NEUTRAL_CIVILIAN ARMY_SURVIVAL_ALLY ARMY_SURVIVAL_ENEMY' ),
+            },
+        },
+    },
+}
+```
+
 
 # Markers
 The pathing of the survival AI is relatively simplistic and uses its own navigation system through the maps markers. It follows a simple but powerful naming rule set to allow per player lanes or scattered spawning and expanded pathing.
