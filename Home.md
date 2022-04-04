@@ -5,9 +5,9 @@
 ## Project Setup
 
 [Mission Setup](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Mission-Setup):
-* -Basic Script Editing
-* -Setup Scenario File
-* Markers
+* [Editing the Scripts](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Mission-Setup#editing-the-scripts)
+* [Scenario File Setup](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Mission-Setup#scenario-file-setup)
+* [Map Markers](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Mission-Setup#markers)
 
 Mission Scripting:
 * Script Setup (Editable Variables)
