@@ -74,7 +74,7 @@ options =
 }
 ```
 
-## Remove Sub-Option
+### Remove Sub-Option
 Some options will need to be specific and won't necessarily work with all maps, for this we can remove the sub options quiet easily. Below is the same option as the first option example except with all other gamemodes removed. We simply remove the table of the sub-option we don't want anymore.
 
 Example:
@@ -91,7 +91,7 @@ Example:
 },
 ```
 
-## Adding Sub-Option
+### Adding Sub-Option
 Similarly to removal of the sub-option we can easily add more options, below we use the build time as an example as the `key` is the actual seconds of build time we are allowing players to choose from.
 
 Example:
