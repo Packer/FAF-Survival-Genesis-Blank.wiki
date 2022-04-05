@@ -8,9 +8,9 @@
 * [Scenario File Setup](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Mission-Setup#scenario-file-setup)
 * [Map Markers](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Mission-Setup#markers)
 
-Mission Scripting:
-* Script Setup (Editable Variables)
-* Adding or Remove Options
+[Mission Scripting](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Mission-Scripting):
+* [Script Setup](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Mission-Scripting#script-setup)
+* [Adding, Removing or Hiding Options](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Mission-Scripting#adding-removing-or-hiding-options)
 * Restrictions
 * Map Length
 
