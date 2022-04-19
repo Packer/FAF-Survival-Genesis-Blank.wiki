@@ -14,8 +14,8 @@
 * Restrictions
 * Map Length
 
-Waves:
-* Creating a Wable Table
+[Waves and Unit Tables](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Waves-and-Unit-Tables)
+* [Creating a Wave Table](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Waves-and-Unit-Tables#creating-a-wave-table)
 * Creating Boss Waves
 * Adding Nukes
 * Custom Unit Spawning
