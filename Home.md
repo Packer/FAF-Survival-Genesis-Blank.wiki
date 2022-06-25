@@ -19,7 +19,7 @@
 * Creating Boss Waves
 * Adding Nukes
 * Custom Unit Spawning
-* Adding Mod Support
+* [Adding Mod Support](https://github.com/Packer/FAF-Survival-Genesis-Blank/wiki/Adding-Mod-Support)
 
 Gamemodes:
 * Adding Gamemode
