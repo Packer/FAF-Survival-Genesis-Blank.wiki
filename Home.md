@@ -19,8 +19,6 @@
 * Creating Boss Waves
 * Adding Nukes
 * Custom Unit Spawning
-
-Unit Tables:
 * Adding Mod Support
 
 Gamemodes:
